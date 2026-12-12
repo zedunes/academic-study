@@ -1,0 +1,22 @@
+@page { size:A4; margin:24mm 21mm 23mm; @top-center{content:string(course); color:#354b24} @bottom-center{content:counter(page);color:#354b24} }
+@page:first { @top-center{content:none} @bottom-center{content:none} }
+html {direction:rtl; color:#23281d;background:#fffef9;font:15pt/1.75 Amiri,"Noto Naskh Arabic",serif;print-color-adjust:exact}
+h1,h2,h3,h4 {font-family:"Noto Kufi Arabic",Tahoma,sans-serif;color:#354b24;break-after:avoid;line-height:1.65}
+h1 {string-set:course content();font-size:22pt}
+h2 {font-size:18pt;border-bottom:1pt solid #b59953}
+h3,h4 {font-size:14pt}
+.cover {display:grid;place-content:center;text-align:center;min-height:238mm;background:#293e23;color:#fcf6df;border:4pt double #d3b16b;break-after:page}
+.cover h1,.cover h2 {color:#ffe4a0}
+p,li {orphans:3;widows:3}
+table {width:100%;border-collapse:collapse;font-size:12pt}
+th,td {padding:4pt;text-align:right;border:1px solid #cfd2c4;overflow-wrap:anywhere}
+th {background:#354b24;color:white}
+thead {display:table-header-group}
+tr:nth-child(even),blockquote {background:#eff1e4}
+tr,figure,svg {break-inside:avoid}
+img,svg {max-width:100%;height:auto}
+blockquote,.editor {padding:6pt 10pt;margin:8pt 0;border-inline-start:3pt solid #526237}
+.editor {color:#732c40;background:#fff8ed;border-color:#8c6025}
+a,strong {color:#735023}
+time,code,[dir=ltr] {direction:ltr;unicode-bidi:isolate}
+.answers {break-before:page}

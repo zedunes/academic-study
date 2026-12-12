@@ -1,0 +1,4 @@
+interface:
+  display_name: "دراسة العلوم الإسلامية وتحقيقها"
+  short_description: "تفريغ الحصص وتحقيق الدروس وبناء مراجع المواد ومراجعتها"
+  default_prompt: "استخدم $academic-study لمعالجة الدرس المحدد واستكمال النواقص بصيغتي Markdown وPDF."
